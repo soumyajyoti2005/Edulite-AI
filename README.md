@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📚 PadhloAI
+# 📚 EduliteAI
 
 **AI-powered education platform for rural India**
 
@@ -39,7 +39,7 @@ Upload your state-board textbooks → Chat with Vidya → Generate quizzes → T
 
 ## 🌟 Project Overview
 
-**PadhloAI** (पढ़लो AI — *"Read it, AI"*) is a full-stack, open-source educational assistant built for students in rural and semi-urban India.
+**EduliteAI** is a full-stack, open-source educational assistant built for students in rural and semi-urban India.
 
 Students can upload their state-board textbooks and notes (PDF, TXT, MD), then:
 - 💬 **Ask questions** to Vidya, the AI tutor, grounded only in their own materials
